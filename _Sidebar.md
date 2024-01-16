@@ -1,4 +1,4 @@
 ### HELP
-* [프로젝트 소개](https://guides.github.com)
-* [사용 가이드]
-* [개발 가이드]
+* [가이드](https://guides.github.com)
+* [사용자 도웅말](https://user.guides.github.com)
+* [개발자 도움말](https://develop.guides.github.com)
